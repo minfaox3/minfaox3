@@ -7,14 +7,10 @@ https://minfaox3.net/
 ### プロフィール(About)
 https://minfaox3.net/about
 
-### 特設
-https://concepts.minfaox3.net/
-
 ### メール(e-mail)
 contact[a]minfaox3.net
 
 ## 最近の取り組み(Recent works)
-* カメラとレンダーテクスチャを利用したジオメトリシェーダでのパーティクル生成
 * Plugin_GPTSoVITS
   * https://github.com/minfaox3/Plugin_GPTSoVITS
 
